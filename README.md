@@ -70,7 +70,7 @@ defined consistently in the implemented game.
   `Mystery Tile`                        Triggers a random outcome, such as bonus coins, an extra move, or backward movement.
 
    `Safe Tile`                           Protects the player from negative tile effects for the current turn.
-  -----------------------------------------------------------------------
+ 
 
 ## Features
 
@@ -146,7 +146,7 @@ Constructors, destructors and STL containers (for example,
 
   `GameUI`                            Displays menus, board information,
                                       player status and messages.
-  -----------------------------------------------------------------------
+  
 
 The final class responsibilities may be refined during implementation to
 avoid storing the same data in multiple classes.
