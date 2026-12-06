@@ -74,7 +74,7 @@ defined consistently in the implemented game.
                                       bonus coins, an extra move, or
                                       backward movement.
 
-  Safe Tile                           Protects the player from negative
+   Safe Tile                           Protects the player from negative
                                       tile effects for the current turn.
   -----------------------------------------------------------------------
 
