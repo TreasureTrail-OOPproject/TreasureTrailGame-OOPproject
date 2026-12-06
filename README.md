@@ -1,2 +1,2 @@
-# TreasureTrailGame-OOPproject
-Treasure Trail Game --- A 2D turn based multiplayer board game built in C++ with SFML. Features dice movement, special tiles, treasure chests, and clean OOP architecture.
+# TREASURE TRAIL --- The Ultimate Treasure Hunt
+Treasure Trail is a 2D, turn based local multiplayer board game developed in C++ using SFML as an Object-Oriented Programming (OOP) term project. Two to four players compete along a winding tile path, rolling a six-sided die, collecting coins and keys, triggering special tile effects, and unlocking treasure chests to be the first to reach the final treasure tile. 
