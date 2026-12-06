@@ -260,7 +260,7 @@ members' computers.
 
   Days 13--14                         Fix bugs, prepare instructions and
                                       complete the demonstration.
-  -----------------------------------------------------------------------
+ 
 
 ## Future Improvements
 
