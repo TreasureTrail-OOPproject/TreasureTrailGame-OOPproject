@@ -61,22 +61,15 @@ defined consistently in the implemented game.
 
   `Coin Tile`                           Adds coins to the player's total.
 
-  `Key Tile`                            Gives the player a key for a bonus
-                                      chest.
+  `Key Tile`                            Gives the player a key for a bonus chest.
 
-  `Trap Tile`                           Moves the player backwards by a
-                                      fixed number of spaces.
+  `Trap Tile`                           Moves the player backwards by a fixed number of spaces.
 
-  `Boost Tile`                          Moves the player forwards by a
-                                      fixed number of spaces.
+  `Boost Tile`                          Moves the player forwards by a fixed number of spaces.
 
-  `Mystery Tile`                        Triggers a random outcome, such as
-                                      bonus coins, an extra move, or
-                                      backward movement.
+  `Mystery Tile`                        Triggers a random outcome, such as bonus coins, an extra move, or backward movement.
 
-   `Safe Tile`                           Protects the player from negative
-                                 
-tile effects for the current turn.
+   `Safe Tile`                           Protects the player from negative tile effects for the current turn.
   -----------------------------------------------------------------------
 
 ## Features
