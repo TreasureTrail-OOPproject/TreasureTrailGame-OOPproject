@@ -57,25 +57,26 @@ defined consistently in the implemented game.
   -----------------------------------------------------------------------
   Tile                                Effect
   ----------------------------------- -----------------------------------
-  Normal Tile                         No special effect.
+  `Normal Tile`                         No special effect.
 
-  Coin Tile                           Adds coins to the player's total.
+  `Coin Tile`                           Adds coins to the player's total.
 
-  Key Tile                            Gives the player a key for a bonus
+  `Key Tile`                            Gives the player a key for a bonus
                                       chest.
 
-  Trap Tile                           Moves the player backwards by a
+  `Trap Tile`                           Moves the player backwards by a
                                       fixed number of spaces.
 
-  Boost Tile                          Moves the player forwards by a
+  `Boost Tile`                          Moves the player forwards by a
                                       fixed number of spaces.
 
-  Mystery Tile                        Triggers a random outcome, such as
+  `Mystery Tile`                        Triggers a random outcome, such as
                                       bonus coins, an extra move, or
                                       backward movement.
 
-   Safe Tile                           Protects the player from negative
-                                      tile effects for the current turn.
+   `Safe Tile`                           Protects the player from negative
+                                 
+tile effects for the current turn.
   -----------------------------------------------------------------------
 
 ## Features
