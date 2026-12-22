@@ -22,6 +22,12 @@ A 2D, turn-based local multiplayer board game developed in **C++17** using the *
 
 ## About the Game
 
+Treasure Trail is a local multiplayer board game for **2–4 players on one computer**. Each player enters an explorer name and uses a uniquely coloured token. Players take turns rolling a six-sided die and moving along a winding 50-tile path across a tropical island.
+
+During the expedition, players can collect gold coins and golden keys, encounter special tiles, and unlock milestone treasure chests. The game combines familiar dice-based board movement with a treasure-hunt theme, collectible items, tile effects, and a final scoring system.
+
+The game includes a complete screen flow, from the main menu and expedition setup to the active board and winner podium.
+
 ## Project Structure
 
 ```text
@@ -52,12 +58,6 @@ TreasureTrail/
     └── main.cpp
 ```
 
-
-Treasure Trail is a local multiplayer board game for **2–4 players on one computer**. Each player enters an explorer name and uses a uniquely coloured token. Players take turns rolling a six-sided die and moving along a winding 50-tile path across a tropical island.
-
-During the expedition, players can collect gold coins and golden keys, encounter special tiles, and unlock milestone treasure chests. The game combines familiar dice-based board movement with a treasure-hunt theme, collectible items, tile effects, and a final scoring system.
-
-The game includes a complete screen flow, from the main menu and expedition setup to the active board and winner podium.
 
 ## Gameplay
 
