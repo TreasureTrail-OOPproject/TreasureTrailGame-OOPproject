@@ -49,7 +49,7 @@ effects.
     chest.
 7.  The first player to reach the final treasure tile wins.
 
-The final-tile rule (whether players may reach or pass the tile) will be
+The final-tile rule will be
 defined consistently in the implemented game.
 
 ### Tile Types
