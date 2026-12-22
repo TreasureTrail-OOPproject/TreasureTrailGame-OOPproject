@@ -209,9 +209,9 @@ cd TreasureTrailGame-OOPproject
 
 | Name | Roll Number |
 | --- | --- |
-| Alishba Suleman | BCSF25M553 |
-| Iram Sarfraz | BCSF25M510 |
+| Irum Sarfraz | BCSF25M510 |
 | Amina Mukhtar | BCSF25M547 |
+| Alishba Suleman | BCSF25M553 |
 
 ---
 
