@@ -11,13 +11,13 @@ A 2D, turn-based local multiplayer board game developed in **C++17** using the *
 ## Table of Contents
 
 - [About the Game](#about-the-game)
+- [Project Structure](#project-structure)
 - [Gameplay](#gameplay)
 - [Features](#features)
 - [OOP Concepts](#object-oriented-design--architecture)
 - [Class Structure](#class-structure)
 - [Technology Stack](#technology-stack)
 - [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
 - [Team](#team)
 
 ## About the Game
