@@ -146,7 +146,7 @@ The project also uses C++ features such as constructors, destructors, STL contai
 | `SafeTile` | Gives the player protection against the next negative tile effect. |
 | `Player` | Stores a player's name, token colour, position, score-related state and inventory. |
 | `Dice` | Generates a random value from one to six. |
-| `Inventory` | Manages a player's collectible items, including keys and coins. |
+| `Inventory` | Manages a player's keys and collectible items. |
 | `TreasureChest` | Checks whether a player has a key, unlocks a chest and awards its reward. |
 | `GameUI` | Handles screens, menus, board rendering, player information, animations, window events and sound effects. |
 
